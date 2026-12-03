@@ -1,0 +1,33 @@
+====================================================
+ZOMBIE FIRLAT MODU (1.20.1 FORGE) - HIC PROGRAM INDIRMEDEN .JAR ALMA REHBERI
+====================================================
+
+Bu ZIP icinde modun TAM CALISIR (Sol Tik Tut + Sag Tik Firlat) kodlari ve
+GitHub uzerinden tek tikla .jar dosyasi ureten otomatik ayar dosyasi var.
+
+ADIM 1:
+Bu ZIP dosyasini masaustune bir klasore cikart.
+
+ADIM 2:
+Tarayicidan https://github.com adresine gir ve ucretsiz hesap ac (veya giris yap).
+
+ADIM 3:
+Sag ustteki "+" isaretine bas -> "New repository" de.
+Isim olarak "zombie-firlat" yaz ve alttaki yesil "Create repository" butonuna bas.
+
+ADIM 4:
+Acilan sayfada "uploading an existing file" yazisina tikla.
+Klasore cikardigin TUM dosyalari ve klasorleri (.github klasoru dahil!) surukleyip sayfaya birak.
+Yukleme bitince alttaki yesil "Commit changes" butonuna bas.
+
+ADIM 5:
+Sayfanin ust menusundeki "Actions" sekmesine tikla.
+Orada "Build Forge Mod JAR" isleminin calistigini goreceksin (yaklasik 2-3 dakika surer, yaninda yesil tik cikacak).
+
+ADIM 6:
+Yesil tik cikan isleme tikla, en altta "Artifacts" basligi altinda "ZombieFirlat-Mod-JAR" yazisini goreceksin.
+Ona tikladiginda hazir .jar dosyan bilgisayarina inecek!
+
+ADIM 7:
+Inen .jar dosyasini TLauncher'daki "mods" klasorune at ve 1.20.1 Forge ile oyuna gir!
+====================================================
